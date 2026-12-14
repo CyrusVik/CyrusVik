@@ -1,9 +1,9 @@
 ### Hi there 👋, I'm VIK
 
-- 🌱 我目前正在学习：Web 前端开发 / Java
-- 🔭 我目前正在做：个人博客（CyrusVik.github.io）
-- 💬 可以问我关于：前端基础、Git 使用、Minecraft
-- 📫 如何联系我：your-email@example.com
+- 🌱 Web 前端开发
+- 🔭 我目前正在做：
+- 💬 可以问我关于
+- 📫 如何联系我：cyrusvik@outlook.com
 
 #### 🛠️ 技术栈
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
